@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="img" aria-labelledby="t"><title id="t">Illustration: a clay cazuela of seafood soup with lime and chiles</title>
+<ellipse cx="320" cy="470" rx="270" ry="50" fill="#07211f" opacity=".5"/>
+<path d="M70 250h500c0 140-112 230-250 230S70 390 70 250z" fill="#d9573f"/>
+<path d="M70 250h500c0 18-2 34-6 50H76c-4-16-6-32-6-50z" fill="#b8432f"/>
+<g stroke="#f2d9b8" stroke-width="5" fill="none" opacity=".55"><path d="M110 330h420M130 370h380"/></g>
+<path d="M40 250a280 30 0 0 0 560 0a280 30 0 0 0-560 0z" fill="#ff8a6e"/>
+<ellipse cx="320" cy="250" rx="250" ry="22" fill="#c43c22"/>
+<g><path d="M200 244c20-22 54-22 70 0" fill="#ffb39b" stroke="#fff3ea" stroke-width="5"/><path d="M360 246c18-20 50-20 66 0" fill="#ffb39b" stroke="#fff3ea" stroke-width="5"/>
+<circle cx="300" cy="244" r="20" fill="#9ed36a"/><circle cx="300" cy="244" r="13" fill="#d4ef9e"/><path d="M300 231v26M287 244h26M291 235l18 18M309 235l-18 18" stroke="#9ed36a" stroke-width="2"/>
+<path d="M440 236c30-8 50 4 60 16" stroke="#2e7d32" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M150 250c-6-16 4-28 22-28" stroke="#7a1f12" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+<g class="steam" fill="none" stroke="#7fd6c2" stroke-width="7" stroke-linecap="round" opacity=".9">
+<path d="M250 190c-20-30 20-40 0-80s20-40 0-70"/><path d="M330 180c-20-30 20-40 0-80s20-50 0-80"/><path d="M410 190c-20-30 20-40 0-80s20-40 0-70"/></g>
+<path d="M60 250c-30 0-40-30-10-34M580 250c30 0 40-30 10-34" stroke="#d9573f" stroke-width="16" fill="none" stroke-linecap="round"/>
+</svg>

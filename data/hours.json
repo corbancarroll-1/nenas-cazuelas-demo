@@ -1,0 +1,16 @@
+{
+  "_howto": "Edit this one file to change hours. 24h times, Central Time. Each day is a list of [open, close]. Add holidays under exceptions. Set notice to show a banner, or leave it empty.",
+  "weekly": {
+    "mon": [["06:30", "21:00"]],
+    "tue": [["06:30", "21:00"]],
+    "wed": [["06:30", "21:00"]],
+    "thu": [["06:30", "21:00"]],
+    "fri": [["06:30", "22:00"]],
+    "sat": [["06:30", "22:00"]],
+    "sun": [["08:00", "20:00"]]
+  },
+  "exceptions": [
+    { "date": "2026-12-25", "closed": true, "label": "Christmas" }
+  ],
+  "notice": ""
+}
